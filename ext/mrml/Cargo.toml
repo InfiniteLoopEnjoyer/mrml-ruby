@@ -6,7 +6,8 @@ edition = "2018"
 
 [dependencies]
 mrml = { version = "6.0.1", features = ["css-inline"] }
-magnus = "0.8"
+magnus = "0.8.5"
+rb-sys = "0.9.128"
 
 [dependencies.serde]
 version = "1.0"
